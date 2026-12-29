@@ -1,11 +1,11 @@
 [
   {
-    "Author": "CandyApple (patched)",
-    "Name": "Slappy & Grabby (Patched)",
+    "Author": "CandyApple (Patched by Eve)",
+    "Name": "Slappy & Grabby (Smooth Edition)",
     "InternalName": "GrabbySlappy",
     "IconUrl": "https://raw.githubusercontent.com/CandyAppleUwU/SlappyGrabby/main/images/icon.png",
-    "AssemblyVersion": "0.2.25.2",
-    "Description": "Patched 0.2.25.2 build: fixes kiss-target neck craning/180-degree head turns and adds smooth continuous remote hand interpolation + Hand movement speed slider (Settings -> Grab -> Movement -> Hand movement speed).\n\n18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are asked first before hand holding or being leashed, unless you chose to always allow them.\n\nSettings: /slappy",
+    "AssemblyVersion": "0.2.25.3",
+    "Description": "Patched 0.2.25.3 build: fixes kiss-target neck craning/180-degree head turns, adds smooth continuous remote hand interpolation + Hand movement speed slider (Settings -> Grab -> Movement -> Hand movement speed), and keeps stock anatomical arm limits.\n\n18+ only.\n\nHold your grab key (Alt) and click a character's body: a quick click slaps, holding grabs and pulls - your character reaches out with a hand, and it all jiggles back when you let go.\n\n- Group grab (Ctrl): both cheeks or both breasts at once.\n- Hand lock (L): your hands keep holding after you let go of the mouse.\n- Up / down mirror (.): group grabs move one side up, the other down.\n- Hold someone's hand and walk off: they walk with you, NPCs included.\n- Leashes (/slappy leash): leashes, chains, retractables, handcuffs and more - on NPCs, your own minion, or pairs who accept.\n\nSync: pair with friends using sync codes and you see each other's grabs and leashes. Holding hands, you really walk together - whoever moves last leads. Pairs are asked first before hand holding or being leashed, unless you chose to always allow them.\n\nSettings: /slappy",
     "ApplicableVersion": "any",
     "Tags": [
       "physics",
@@ -21,15 +21,15 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Grab, slap, hold hands and leash characters - patched for smooth hands & kissing (18+)",
+    "Punchline": "Patched Slappy & Grabby — smooth hands + kiss alignment fix (18+)",
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/EveMaellune/dalamud-plugins",
-    "TestingAssemblyVersion": "0.2.25.2",
+    "TestingAssemblyVersion": "0.2.25.3",
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/EveMaellune/dalamud-plugins/releases/download/v0.2.25.2/latest.zip",
-    "DownloadLinkTesting": "https://github.com/EveMaellune/dalamud-plugins/releases/download/v0.2.25.2/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/EveMaellune/dalamud-plugins/releases/download/v0.2.25.2/latest.zip",
-    "LastUpdate": 1798566865,
+    "DownloadLinkInstall": "https://github.com/EveMaellune/dalamud-plugins/releases/download/v0.2.25.3/latest.zip",
+    "DownloadLinkTesting": "https://github.com/EveMaellune/dalamud-plugins/releases/download/v0.2.25.3/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/EveMaellune/dalamud-plugins/releases/download/v0.2.25.3/latest.zip",
+    "LastUpdate": 1798568450,
     "DownloadCount": 0,
     "TestingDalamudApiLevel": 15
   }
