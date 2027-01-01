@@ -32,5 +32,43 @@
         "LastUpdate":  1798773519,
         "DownloadCount":  0,
         "TestingDalamudApiLevel":  15
+    },
+    {
+        "Author":  "Luci (Patched by Eve)",
+        "Name":  "Universal Mod Converter (VFX Support)",
+        "InternalName":  "UniversalModConverter",
+        "IconUrl":  "https://raw.githubusercontent.com/link-0402/Universal-Mod-Converter/main/images/icon.png",
+        "AssemblyVersion":  "2.0.1.1",
+        "Description":  "Based on upstream Universal Mod Converter 2.0.1.0 (https://github.com/link-0402/Universal-Mod-Converter) with VFX-only mod and multi-slot toggle patches.\n\nVFX Support \u0026 Toggle patches:\n- Detects pure VFX-only mods (IMC entries, IMC groups, vanilla IMC AVFX overrides) with a VFX badge.\n- Safe VFX-only conversion: preserves target variant MaterialId/DecalId/AttributeMask/SoundId/MaterialAnimationId, updates only VfxId, and skips Eqp/Gmp/Est overwrites.\n- VFX-aware post-write verification.\n- Toggle option creation for VFX mods and gear across all output modes, optional original-item toggling, and multi-slot fan-out runs.\n- Optional automatic GlobalEqp anti-hide rules for accessory targets (DoNotHideRingL/R, DoNotHideBracelets, DoNotHideNecklace, DoNotHideEarrings).\n\nConvert gear, facewear, hair, face, tail, Viera ear and skin assets in Penumbra mods to other items, slots and races, swap idle and emote animations (optionally as an option group of idle slots), retarget animations to other races, and merge two modpacks into one. Supports the Penumbra 1.7+ mod format, retargets game paths, model/material references and metadata, previews every change, and can revert conversions.",
+        "ApplicableVersion":  "any",
+        "Tags":  [
+                     "penumbra",
+                     "modding",
+                     "ffxiv",
+                     "gear",
+                     "hair",
+                     "animation",
+                     "merge",
+                     "vfx"
+                 ],
+        "CategoryTags":  [
+                             "Modding"
+                         ],
+        "DalamudApiLevel":  15,
+        "LoadRequiredState":  0,
+        "LoadSync":  false,
+        "CanUnloadAsync":  true,
+        "LoadPriority":  0,
+        "Punchline":  "Universal Mod Converter 2.0.1 + VFX-only mod support, multi-slot toggles, and accessory GlobalEqp.",
+        "AcceptsFeedback":  false,
+        "RepoUrl":  "https://github.com/EveMaellune/dalamud-plugins",
+        "TestingAssemblyVersion":  "2.0.1.1",
+        "IsTestingExclusive":  false,
+        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/umc-v2.0.1.1/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/umc-v2.0.1.1/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/umc-v2.0.1.1/latest.zip",
+        "LastUpdate":  1798779813,
+        "DownloadCount":  0,
+        "TestingDalamudApiLevel":  15
     }
 ]
