@@ -75,8 +75,8 @@
         "Author":  "Eve",
         "Name":  "GlamSync",
         "InternalName":  "GlamSync",
-        "AssemblyVersion":  "1.1.1.0",
-        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.1.1.0:\n- Added an interactive Quick Guide popup (? Guide button \u0026 /glamsync help) explaining every tab, apply mode, and how to release Penumbra temporary locks.\n- Renamed active override action to Unlock / Reset with a clear tooltip and added /glamsync reset.\n\nAlso includes v1.1.0.0 safety \u0026 UI upgrades:\n- Removed cross-item rival expansion bug so mega-packs and core mods never disable unrelated outfits, idles, or VFX.\n- Automatic Core / Mega-Pack protection (Bibo+, YAB+, Proteus, upscales, VFX fixes, \u003e25-item packs, non-gear mods).\n- Safe default: Temporary non-destructive Penumbra overrides (plus Permanent mode confirmation modal \u0026 1-click Undo snapshot).\n- Live sync preview, interactive Capture Current Look review modal, and smooth auto-sizing DrawList cards.",
+        "AssemblyVersion":  "1.1.2.0",
+        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.1.2.0:\n- Added gear-slot icons on every slot card, Extra Mod card, and Capture Review row using official FFXIV ArmouryBoard textures (plus vector glyphs for Facewear/Extras) and friendly slot labels (Earrings, Necklace, Bracelets, Left/Right Ring, Facewear).\n\nAlso includes v1.1.1.0 Quick Guide \u0026 Unlock/Reset controls and v1.1.0.0 safety upgrades:\n- Interactive Quick Guide popup (? Guide \u0026 /glamsync help), Unlock / Reset button, and /glamsync reset.\n- Safe cross-item rival matching, automatic Core/Mega-Pack protection, Temporary non-destructive default, Permanent confirmation + Undo snapshot, Live Sync Preview, Capture Review modal, and smooth auto-sizing cards.",
         "Punchline":  "Sleek, safe, conflict-free Glamourer-to-Penumbra mod \u0026 option syncing.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/EveMaellune/dalamud-plugins",
@@ -99,10 +99,10 @@
         "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/EveMaellune/dalamud-plugins/main/icons/glamsync.png",
         "AcceptsFeedback":  false,
-        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.1.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.1.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.1.0/latest.zip",
-        "LastUpdate":  1798829743,
-        "Changelog":  "v1.1.1.0: Added interactive Quick Guide popup (? Guide button and /glamsync help), renamed active override button to Unlock / Reset with tooltip, and added /glamsync reset to release temporary Penumbra locks anytime."
+        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.2.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.2.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.2.0/latest.zip",
+        "LastUpdate":  1798831447,
+        "Changelog":  "v1.1.2.0: Added crisp gear-slot icon badges to every slot card, Extra Mod card, and Capture Review row using official FFXIV ArmouryBoard textures (with vector fallback for Facewear and Extras) plus friendly slot names (Earrings, Necklace, Bracelets, Left/Right Ring, Facewear)."
     }
 ]
