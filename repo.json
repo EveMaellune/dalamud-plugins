@@ -75,9 +75,9 @@
         "Author":  "Eve",
         "Name":  "GlamSync",
         "InternalName":  "GlamSync",
-        "AssemblyVersion":  "1.0.0.0",
-        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nFeatures:\n- Automatically reads your Glamourer folder tree, designs, display colours, and equipped items â€” zero manual re-setup.\n- Auto-detects competing Penumbra mods per gear slot and snapshots their exact Single \u0026 Multi option presets.\n- Switching a glam (either from GlamSync, its floating Quick Switcher bar, or directly inside Glamourer) disables rival mods on those slots and the previous glam\u0027s exclusive mods, enables the target glam\u0027s mods with their exact saved options, protects your Pinned Base Mods (e.g. body/skin/YAB+/Proteus), and redraws cleanly.\n- Supports both Permanent collection toggles (default, editable in Penumbra) and non-destructive Temporary Penumbra overrides.\n- 1-click Capture Current Look (via Penumbra\u0027s live on-screen resource paths), inline Penumbra option pickers, Extra Mods section (VFX, hair, makeup, tattoos, poses), and optional Glamourer Mod Association import.",
-        "Punchline":  "Sleek, conflict-free Glamourer-to-Penumbra mod \u0026 option syncing.",
+        "AssemblyVersion":  "1.1.0.0",
+        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.1.0.0:\n- Safety fix: removed aggressive cross-item rival expansion that could disable unrelated outfits, idles, and VFX when mega-packs or body mods were in a profile.\n- Automatic Core / Mega-Pack protection (Bibo+, YAB+, Proteus, upscales, VFX fixes, \u003e25-item packs, and non-gear customization/animation mods are never disabled or auto-assigned).\n- Safe default: Temporary non-destructive Penumbra overrides (plus Permanent mode confirmation modal and 1-click Undo snapshot).\n- Live sync preview showing exact Enable / Disable (with reasons) / Protected counts before applying.\n- Interactive Capture Current Look review modal separating slot matches, optional extras, and skipped core mods.\n- Rewritten auto-sizing card UI with inline saved-option summaries and smooth scrolling.",
+        "Punchline":  "Sleek, safe, conflict-free Glamourer-to-Penumbra mod \u0026 option syncing.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/EveMaellune/dalamud-plugins",
         "Tags":  [
@@ -99,10 +99,10 @@
         "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/EveMaellune/dalamud-plugins/main/icons/glamsync.png",
         "AcceptsFeedback":  false,
-        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.0.0.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.0.0.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.0.0.0/latest.zip",
-        "LastUpdate":  1798821554,
-        "Changelog":  "Initial release: Glamourer folder tree auto-import, automatic rival disabling, pinned base mods protection, inline Penumbra Single/Multi option editors, Capture Current Look, floating Quick Switcher bar, and Permanent/Temporary apply modes."
+        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.0.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.0.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.1.0.0/latest.zip",
+        "LastUpdate":  1798826442,
+        "Changelog":  "v1.1.0.0 Safety \u0026 UI Update: removed cross-item rival expansion bug, added automatic Core/Mega-Pack protection, defaulted to non-destructive Temporary overrides, added Live Sync Preview, interactive Capture Review modal, Permanent confirmation + Undo snapshot, and rewrote cards with DrawList auto-sizing."
     }
 ]
