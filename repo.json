@@ -75,8 +75,8 @@
         "Author":  "Eve",
         "Name":  "GlamSync",
         "InternalName":  "GlamSync",
-        "AssemblyVersion":  "1.2.0.0",
-        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.2.0.0:\n- Interactive Paper-Doll Feminine Mannequin View with flowing layered hair, anatomical anchor pins, smooth Bezier leader lines, Mannequin/List toggle, and 1-click Selected Slot Inspector.\n- Full Protected Mods transparency in Base Mods tab: searchable Auto-Protected Mods list showing exact reasons (Mega-pack count, matched keyword, or non-gear category), 1-click Allow Switching (unprotect) overrides, Restore Protection, and configurable Mega-Pack item threshold slider.\n\nIncludes all v1.1.x safety \u0026 UI features:\n- Official FFXIV gear-slot icons \u0026 friendly names, Quick Guide popup (? Guide \u0026 /glamsync help), Unlock / Reset \u0026 /glamsync reset, Temporary non-destructive default, Permanent confirmation + Undo snapshot, Live Sync Preview, and Capture Current Look review modal.",
+        "AssemblyVersion":  "1.3.0.0",
+        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.3.0.0:\n- Per-Character (Collection-Scoped) + Global Base Mods \u0026 Overrides: automatically switches base mods and active glam tracking when Character Select changes your Penumbra collection.\n- Multi-Step Sync History \u0026 1-Click Revert (/glamsync revert): snapshots every sync in both Temporary and Permanent modes (persisted across restarts) with Revert Last, Revert to Before Any Step, and Revert All to Baseline.\n\nIncludes all v1.2/v1.1 features:\n- Interactive feminine Paper-Doll Mannequin view, official FFXIV gear-slot icons, Auto-Protected Mods inspector with exact reason pills \u0026 Allow Switching overrides, Quick Guide popup, Live Sync Preview, and Capture Review modal.",
         "Punchline":  "Sleek, safe, conflict-free Glamourer-to-Penumbra mod \u0026 option syncing.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/EveMaellune/dalamud-plugins",
@@ -99,10 +99,10 @@
         "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/EveMaellune/dalamud-plugins/main/icons/glamsync.png",
         "AcceptsFeedback":  false,
-        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.2.0.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.2.0.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.2.0.0/latest.zip",
-        "LastUpdate":  1798837201,
-        "Changelog":  "v1.2.0.0: Added feminine Paper-Doll Mannequin view (flowing layered hair, anatomical anchor pins, smooth Bezier leader lines, Mannequin/List toggle, 1-click Selected Slot Inspector) and full Protected Mods transparency in Base Mods tab (Auto-Protected Mods with exact reason pills, Allow Switching overrides, Restore Protection, Mega-Pack threshold slider)."
+        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.3.0.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.3.0.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.3.0.0/latest.zip",
+        "LastUpdate":  1798839041,
+        "Changelog":  "v1.3.0.0: Added per-character (collection-scoped) + Global Base Mods \u0026 Overrides with automatic Character Select refresh and per-collection sync tracking, plus persistent multi-step Sync History (GlamSync_history.json) and 1-click Revert (/glamsync revert, History popup, Revert to Before Any Step, Revert All to Baseline)."
     }
 ]
