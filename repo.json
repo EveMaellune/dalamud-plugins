@@ -75,8 +75,8 @@
         "Author":  "Eve",
         "Name":  "GlamSync",
         "InternalName":  "GlamSync",
-        "AssemblyVersion":  "1.4.1.0",
-        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.4.1.0:\n- Seamless Isolated Studio Portrait Capture (Direct3D 11 GPU CharaView): renders ONLY your character directly from FFXIV\u0027s studio render target onto a sleek dark studio gradient backdrop — zero other players, zero nameplates, zero HUD, and zero camera setup! Auto-opens \u0026 closes Character view (or reuses Try On if open).\n\nIncludes all v1.4/v1.3/v1.2 features:\n- Visual Portrait Gallery tab (3:4 cards, folder chips, S/M/L sizing, Favorites, Synced Only \u0026 Missing Portrait filters), Live Viewport / Clipboard / Image Import capture modes, Quick Peek safe temporary try-on banner, Per-Character + Global Base Mods, Multi-Step Sync History \u0026 Revert (/glamsync revert), Paper-Doll Mannequin view, and Auto-Protected Mods inspector.",
+        "AssemblyVersion":  "1.4.2.0",
+        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.4.2.0:\n- Fixed Isolated Studio Portrait Capture timeout \u0026 vanilla glam issue: copies your live Glamourer appearance \u0026 equipment directly into the isolated studio CharaView (CharaViewModelData.CopyFromCharacter + SetModelData), removes the overly strict CharaView state check, scans RenderTargetManager.CharaViewTextures directly, and logs clear diagnostics.\n\nIncludes all v1.4/v1.3/v1.2 features:\n- Visual Portrait Gallery tab (3:4 cards, folder chips, S/M/L sizing, Favorites, Synced Only \u0026 Missing Portrait filters), Isolated Studio / Live Viewport / Clipboard / Image Import capture modes, Quick Peek safe temporary try-on banner, Per-Character + Global Base Mods, Multi-Step Sync History \u0026 Revert (/glamsync revert), Paper-Doll Mannequin view, and Auto-Protected Mods inspector.",
         "Punchline":  "Sleek, safe, conflict-free Glamourer-to-Penumbra mod \u0026 option syncing.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/EveMaellune/dalamud-plugins",
@@ -99,10 +99,10 @@
         "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/EveMaellune/dalamud-plugins/main/icons/glamsync.png",
         "AcceptsFeedback":  false,
-        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.1.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.1.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.1.0/latest.zip",
-        "LastUpdate":  "1798862489",
+        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.2.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.2.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.2.0/latest.zip",
+        "LastUpdate":  "1798901870",
         "Changelog":  "v1.3.0.0: Added per-character (collection-scoped) + Global Base Mods \u0026 Overrides with automatic Character Select refresh and per-collection sync tracking, plus persistent multi-step Sync History (GlamSync_history.json) and 1-click Revert (/glamsync revert, History popup, Revert to Before Any Step, Revert All to Baseline)."
     }
 ]
