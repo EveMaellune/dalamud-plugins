@@ -75,8 +75,8 @@
         "Author":  "Eve",
         "Name":  "GlamSync",
         "InternalName":  "GlamSync",
-        "AssemblyVersion":  "1.4.2.0",
-        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.4.2.0:\n- Fixed Isolated Studio Portrait Capture timeout \u0026 vanilla glam issue: copies your live Glamourer appearance \u0026 equipment directly into the isolated studio CharaView (CharaViewModelData.CopyFromCharacter + SetModelData), removes the overly strict CharaView state check, scans RenderTargetManager.CharaViewTextures directly, and logs clear diagnostics.\n\nIncludes all v1.4/v1.3/v1.2 features:\n- Visual Portrait Gallery tab (3:4 cards, folder chips, S/M/L sizing, Favorites, Synced Only \u0026 Missing Portrait filters), Isolated Studio / Live Viewport / Clipboard / Image Import capture modes, Quick Peek safe temporary try-on banner, Per-Character + Global Base Mods, Multi-Step Sync History \u0026 Revert (/glamsync revert), Paper-Doll Mannequin view, and Auto-Protected Mods inspector.",
+        "AssemblyVersion":  "1.4.7.0",
+        "Description":  "Sleek, conflict-free Glamourer-to-Penumbra mod and option preset syncing.\n\nNew in v1.4.7.0:\n- Built-in Random Studio Pose Pack (52 standing portrait poses, 145 race-matched variants for Au Ra, Hyur, Miqo\u0027te, and Viera) with non-repeating 1-click re-rolls, plus custom .pose / .zip pose pack \u0026 Standing modes and camera turn controls (Front / 3/4 L / 3/4 R).\n- Interactive Non-Destructive Zoom \u0026 Crop Editor: scroll to zoom (1.0x–3.5x), click-and-drag directly on the portrait preview to reframe, or use 1-click Full / Waist / Bust presets — backed by crisp 720x960 high-res captures.\n- Rock-solid Isolated Studio GPU Snap: thread-safe D3D11 render-thread readback, in-place Glamourer Human updates (with cross-race support), and post-physics Havok hkaPose skeleton posing.\n\nIncludes all v1.4/v1.3/v1.2 features:\n- Visual Portrait Gallery tab (3:4 cards, folder chips, S/M/L sizing, Favorites, Synced Only \u0026 Missing Portrait filters), Live Viewport / Clipboard / Image Import modes, Quick Peek safe temporary try-on banner, Per-Character + Global Base Mods, Multi-Step Sync History \u0026 Revert (/glamsync revert), Paper-Doll Mannequin view, and Auto-Protected Mods inspector.",
         "Punchline":  "Sleek, safe, conflict-free Glamourer-to-Penumbra mod \u0026 option syncing.",
         "ApplicableVersion":  "any",
         "RepoUrl":  "https://github.com/EveMaellune/dalamud-plugins",
@@ -99,10 +99,12 @@
         "LoadPriority":  0,
         "IconUrl":  "https://raw.githubusercontent.com/EveMaellune/dalamud-plugins/main/icons/glamsync.png",
         "AcceptsFeedback":  false,
-        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.2.0/latest.zip",
-        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.2.0/latest.zip",
-        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.2.0/latest.zip",
-        "LastUpdate":  "1798901870",
-        "Changelog":  "v1.3.0.0: Added per-character (collection-scoped) + Global Base Mods \u0026 Overrides with automatic Character Select refresh and per-collection sync tracking, plus persistent multi-step Sync History (GlamSync_history.json) and 1-click Revert (/glamsync revert, History popup, Revert to Before Any Step, Revert All to Baseline)."
+        "DownloadLinkInstall":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.7.0/latest.zip",
+        "DownloadLinkTesting":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.7.0/latest.zip",
+        "DownloadLinkUpdate":  "https://github.com/EveMaellune/dalamud-plugins/releases/download/glamsync-v1.4.7.0/latest.zip",
+        "LastUpdate":  1798907789,
+        "Changelog":  "v1.4.7.0: Built-in 52-pose race-matched random Studio Pose Pack (145 variants), custom .pose/.zip pose pack support, interactive non-destructive Zoom \u0026 Crop editor (scroll zoom, drag-pan, Full/Waist/Bust presets) with 720x960 captures, thread-safe D3D11 render-thread readback, and post-physics Havok posing.",
+        "TestingAssemblyVersion":  "1.4.7.0",
+        "TestingDalamudApiLevel":  15
     }
 ]
